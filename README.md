@@ -23,18 +23,27 @@ A cross-platform GUI application for batch converting PNG (and other image forma
 
 ## Installation
 
-1. **Clone or download this repository**
+### Clone or download this repository
 
-2. **Install Python dependencies:**
+   Suggested to then create a virtual environment:
 
    ```bash
-   pip install -r requirements.txt
+   python -m venv venv
+   venv\Scripts\activate
+   python -m pip install --upgrade pip
    ```
 
-3. **Download and install cwebp:**
-   - Visit: <https://developers.google.com/speed/webp/download>
-   - Download the appropriate version for your OS
-   - Extract and note the path to `cwebp.exe` (Windows) or `cwebp` (macOS/Linux)
+### Install Python dependencies
+
+   ```bash
+      pip install -r requirements.txt
+   ```
+
+### Download and install cwebp
+
+- Visit: <https://developers.google.com/speed/webp/download>
+- Download the appropriate version for your OS.
+- Extract and note the path to `cwebp.exe` (Windows) or `cwebp` (macOS/Linux)
 
 ## Usage
 
@@ -48,7 +57,7 @@ A cross-platform GUI application for batch converting PNG (and other image forma
 
 2. **Configure cwebp path:**
    - If `cwebp` is not found, the app will show an error and open the config directory
-   - Edit `config.toml` and set the correct path to your `cwebp` executable
+   - Edit `config.toml` and set the correct path to your `cwebp` executable. You can also set it in PATH for your user environmental variable.
    - Example (Windows): `cwebp_executable = "C:\\Users\\YourName\\Apps\\WebP_Google\\bin\\cwebp.exe"`
    - Example (Linux/Mac): `cwebp_executable = "/usr/local/bin/cwebp"`
 
@@ -100,7 +109,7 @@ The application stores settings in `config.toml`. You can edit this file directl
 
 - `case_sensitive_filter`: Match file extensions case-sensitively
 - `support_additional_formats`: Enable JPEG, TIFF, BMP conversion
-- `recursive_folder_scan`: Include subfolders
+- `recursive_folder_scan`: Include subdirectories
 - `preserve_directory_structure`: Maintain folder hierarchy
 
 #### `[output]`
