@@ -1,0 +1,7 @@
+## Directories to ignore
+venv/*
+__pycache__/*
+
+## Files to ignore
+*.log
+config.toml
